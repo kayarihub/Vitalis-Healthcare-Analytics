@@ -1,0 +1,2 @@
+# Executive interpretation
+Run `python src/analyze.py` to produce department KPIs. Investigate high-cost departments using case-mix and severity data before recommending cuts. Review denial reasons before changing billing processes. Readmission flags are simulated, not clinically validated. Modeled margin assumes full payment of non-denied bills and is not actual profit. Bed utilization is omitted because staffed-bed capacity is unavailable.
